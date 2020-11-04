@@ -46,3 +46,5 @@ npm run build
 - Server GTA V (RAGE:MP): `rage.crowland.ro:22005`
 - Panel Jucatori: `https://panel.crowland.ro`
 - Forum Comunitate: `https://forum.crowland.ro`
+
+<!-- update: 2020 maintenance -->
